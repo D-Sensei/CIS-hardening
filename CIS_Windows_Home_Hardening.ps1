@@ -336,7 +336,7 @@ echo [*] Configuring Remote Access settings...
 :: Disable Remote Assistance (CIS)
 reg add "HKLM\SYSTEM\CurrentControlSet\Control\Remote Assistance" /v "fAllowToGetHelp" /t REG_DWORD /d 0 /f
 
-:: Disable RDP (Windows Home doesn't support hosting, but disable anyway)
+:: Disable RDP (Windows Home doesnt support hosting, but disable anyway)
 reg add "HKLM\SYSTEM\CurrentControlSet\Control\Terminal Server" /v "fDenyTSConnections" /t REG_DWORD /d 1 /f
 
 :: If RDP must be used - require NLA (Network Level Authentication)
